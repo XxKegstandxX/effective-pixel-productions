@@ -67,20 +67,29 @@ export default async function BookPage({
           <Fact label="Slots" value={String(totalSlots)} />
         </div>
 
-        <p className="relative mt-10 text-sm text-ep-gray opacity-0 animate-fade-in stagger-5">
-          Already booked?{' '}
-          <Link href="/headshots/find" className="text-ep-silver underline underline-offset-4 hover:text-ep-accent transition-colors">
-            Find your booking
-          </Link>
-        </p>
+        <div className="relative mt-10 flex flex-wrap items-center gap-x-8 gap-y-5 opacity-0 animate-fade-in stagger-5">
+          {/* Jumps to the slot grid — on mobile it's well below the fold. */}
+          <a href="#slots" className="btn-primary">
+            Book Now!
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+          </a>
+          <p className="text-sm text-ep-gray">
+            Already booked?{' '}
+            <Link href="/headshots/find" className="text-ep-silver underline underline-offset-4 hover:text-ep-accent transition-colors">
+              Find your booking
+            </Link>
+          </p>
+        </div>
       </section>
 
       <EventContext charityInfo={event.charity_info} imageUrl={event.image_url} />
 
       <div className="sep-line-accent" />
 
-      {/* Slot grid */}
-      <section className="section-padding-sm">
+      {/* Slot grid — scroll-mt clears the fixed nav when jumped to via #slots */}
+      <section id="slots" className="section-padding-sm scroll-mt-24">
         {cancelled && (
           <div className="mb-10 border border-ep-graphite bg-ep-charcoal px-6 py-4 text-sm text-ep-silver max-w-3xl">
             Checkout was cancelled and your slot has been released. Pick a time whenever you&apos;re ready.
