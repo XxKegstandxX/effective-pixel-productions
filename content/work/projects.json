@@ -1,0 +1,14 @@
+{
+  "_note": "Add real projects here. image: path under /public (e.g. /images/work/acme-hero.jpg); leave null to show a placeholder. category must be one of Photography, Set design, Video, Retouching.",
+  "featured": "project-1",
+  "projects": [
+    { "id": "project-1", "name": "Project name", "client": "Client", "category": "Photography", "services": "Product photography · retouching", "image": null, "ratio": "4/3", "flex": "1 1 560px", "offset": 0 },
+    { "id": "project-2", "name": "Project name", "client": "Client", "category": "Set design", "services": "Set build · photography", "image": null, "ratio": "4/5", "flex": "1 1 360px", "offset": 120 },
+    { "id": "project-3", "name": "Project name", "client": "Client", "category": "Video", "services": "Video · editing", "image": null, "ratio": "16/10", "flex": "1 1 460px", "offset": 0 },
+    { "id": "project-4", "name": "Project name", "client": "Client", "category": "Photography", "services": "Lifestyle photography · wardrobe · hair and makeup", "image": null, "ratio": "1/1", "flex": "1 1 380px", "offset": 0 },
+    { "id": "project-5", "name": "Project name", "client": "Client", "category": "Retouching", "services": "Compositing · color", "image": null, "ratio": "3/4", "flex": "1 1 320px", "offset": 80 },
+    { "id": "project-6", "name": "Project name", "client": "Client", "category": "Set design", "services": "Custom build · sculpting", "image": null, "ratio": "16/9", "flex": "1 1 600px", "offset": 0 },
+    { "id": "project-7", "name": "Project name", "client": "Client", "category": "Photography", "services": "E-commerce · high-volume", "image": null, "ratio": "4/3", "flex": "1 1 420px", "offset": 0 },
+    { "id": "project-8", "name": "Project name", "client": "Client", "category": "Video", "services": "Social cutdowns · stop motion", "image": null, "ratio": "4/5", "flex": "1 1 340px", "offset": 60 }
+  ]
+}
