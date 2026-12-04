@@ -13,7 +13,7 @@ const EMAIL = 'al@effectivepixelproductions.com'
 // The five people shown on the homepage; everyone else lives on /team.
 const CREW = [
   { name: 'Al Iannucci', role: 'Owner / Creative Director', photo: '/images/headshots/al-iannucci.jpg' },
-  { name: 'Bianette Pichardo', role: 'Producer', photo: '/images/headshots/biannette-pichardo.jpg' },
+  { name: 'Biannette Pichardo', role: 'Producer', photo: '/images/headshots/biannette-pichardo.jpg' },
   { name: 'Diego Correal', role: 'Photographer', photo: '/images/headshots/diego-correal.jpg' },
   { name: 'Jamie Howarth', role: 'Set Designer', photo: '/images/headshots/jamie-howarth.jpg' },
   { name: 'John Tavares', role: 'Photographer', photo: null },
