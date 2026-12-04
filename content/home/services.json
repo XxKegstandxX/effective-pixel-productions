@@ -4,25 +4,104 @@
       "id": "consult",
       "name": "Consult",
       "desc": "We start with what the images need to do. Creative direction, concepts, mood boards, shot lists and budgets, worked out with you before a single light goes up.",
-      "items": "Creative direction · concepts · shot lists · budgets"
+      "items": "Creative direction · concepts · shot lists · budgets",
+      "groups": [
+        {
+          "title": "Creative direction",
+          "items": [
+            "Concept development",
+            "Mood boards and references",
+            "Shot lists",
+            "Budgets and estimates",
+            "Production planning"
+          ]
+        }
+      ]
     },
     {
       "id": "produce",
       "name": "Produce",
       "desc": "Photography and video in our studio or on location, with sets designed and built for your products.",
-      "items": "Photo · video · set design and builds · wardrobe · hair and makeup · product styling · sculpting"
+      "items": "Photo · video · set design and builds · wardrobe · hair and makeup · product styling · sculpting",
+      "groups": [
+        {
+          "title": "Photography and video",
+          "items": [
+            "Product photography",
+            "Lifestyle and editorial",
+            "E-commerce and catalog",
+            "Campaign imagery",
+            "Video",
+            "On-location and studio"
+          ]
+        },
+        {
+          "title": "Set design",
+          "items": [
+            "Set construction",
+            "Prop sourcing and creation",
+            "Custom builds",
+            "Thematic environments",
+            "Quick-turn modifications"
+          ]
+        },
+        {
+          "title": "Styling",
+          "items": [
+            "Wardrobe styling",
+            "Hair styling",
+            "Makeup artistry",
+            "Product styling",
+            "Talent preparation"
+          ]
+        },
+        {
+          "title": "Specialty",
+          "items": [
+            "Food and product sculpting",
+            "Play-Doh and clay work",
+            "Custom prop building",
+            "Special effects elements",
+            "Miniatures and models"
+          ]
+        }
+      ]
     },
     {
       "id": "manage",
       "name": "Manage",
       "desc": "Producers run crew, talent, scheduling, props and approvals, so your team doesn't have to chase anyone.",
-      "items": "Production management · crew and talent · scheduling · approvals"
+      "items": "Production management · crew and talent · scheduling · approvals",
+      "groups": [
+        {
+          "title": "Production management",
+          "items": [
+            "Producers on every job",
+            "Crew and talent booking",
+            "Scheduling and logistics",
+            "Props and wardrobe sourcing",
+            "Client approvals on set"
+          ]
+        }
+      ]
     },
     {
       "id": "deliver",
       "name": "Deliver",
       "desc": "Retouching, color and compositing, with final files in every format and size you need, on the date we promised.",
-      "items": "Retouching · color · compositing · high-volume delivery"
+      "items": "Retouching · color · compositing · high-volume delivery",
+      "groups": [
+        {
+          "title": "Retouching and post",
+          "items": [
+            "Color correction and grading",
+            "Background compositing",
+            "Product cleanup",
+            "Skin retouching",
+            "High-volume workflows"
+          ]
+        }
+      ]
     }
   ]
 }

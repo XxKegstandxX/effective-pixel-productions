@@ -1,94 +1,70 @@
-import ContactForm from '@/components/ContactForm'
+import type { Metadata } from 'next'
+import ProjectInquiryForm from '@/components/home/ProjectInquiryForm'
+
+export const metadata: Metadata = {
+  title: 'Start a project | Effective Pixel',
+  description: 'Tell us what you are making. We will come back with questions, a plan and a quote.',
+}
+
+const EMAIL = 'al@effectivepixelproductions.com'
+
+const STEPS = [
+  { color: 'bg-consult', title: 'We reply', text: 'Usually within one business day, with any questions we have.' },
+  { color: 'bg-produce', title: 'We talk it through', text: 'Products, shot list, timeline, where the images will live and budget.' },
+  { color: 'bg-deliver', title: 'You get a plan', text: 'A clear scope, crew and quote, so there are no surprises on shoot day.' },
+]
+
+const wrap = 'mx-auto max-w-[1280px] px-5 md:px-[72px]'
 
 export default function Contact() {
   return (
-    <>
-      {/* Hero */}
-      <section className="pt-32 lg:pt-40 pb-20 section-padding relative">
-        {/* Large decorative number */}
-        <div className="absolute right-0 top-20 translate-x-1/4 display-number opacity-0 animate-fade-in">
-          04
+    <section className={`${wrap} flex flex-col gap-16 pb-[clamp(96px,12vw,160px)] pt-[clamp(140px,14vw,220px)]`}>
+      <div className="flex flex-col gap-7">
+        <div className="flex items-center gap-3 text-[13px] font-bold uppercase tracking-[0.2em] text-ep-silver">
+          <span className="h-2.5 w-2.5 rounded-[2px] bg-deliver" aria-hidden="true" />
+          Start a project
         </div>
+        <h1 className="m-0 text-[clamp(56px,10vw,160px)] font-extrabold leading-[0.9] tracking-[-0.05em]">
+          Let&apos;s make
+          <br />
+          <span className="accent-serif text-consult-text">something.</span>
+        </h1>
+      </div>
 
-        <div className="relative max-w-3xl">
-          <div className="flex items-center gap-4 mb-8 opacity-0 animate-fade-in">
-            <span className="w-12 h-px bg-ep-accent" />
-            <span className="text-xs uppercase tracking-widest text-ep-accent">Get in Touch</span>
-          </div>
-          <h1 className="font-display text-display-lg lg:text-display-xl text-ep-white mb-6 opacity-0 animate-fade-in-up stagger-1">
-            Let's Talk
-          </h1>
-          <p className="text-xl text-ep-silver leading-relaxed opacity-0 animate-fade-in-up stagger-2">
-            Have a project in mind? We'd love to hear about it. 
-            Tell us what you're working on and we'll get back to you shortly.
-          </p>
-        </div>
-      </section>
-
-      {/* Separator */}
-      <div className="sep-line-accent" />
-
-      {/* Contact Form Section */}
-      <section className="section-padding">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-24">
-          {/* Form */}
-          <div className="lg:col-span-7">
-            <ContactForm />
+      <div className="flex flex-wrap gap-x-16 gap-y-14">
+        <div className="flex min-w-0 flex-[1_1_340px] flex-col gap-10 md:max-w-[420px]">
+          <div className="flex flex-col gap-3">
+            <a
+              href={`mailto:${EMAIL}`}
+              className="text-[clamp(18px,1.7vw,24px)] font-extrabold tracking-[-0.02em] text-ep-white underline decoration-deliver decoration-[3px] underline-offset-8 [overflow-wrap:anywhere]"
+            >
+              {EMAIL}
+            </a>
+            <p className="m-0 text-[17px] text-ep-silver">Studio in Lincoln, Rhode Island</p>
           </div>
 
-          {/* Contact Info Sidebar */}
-          <div className="lg:col-span-5">
-            <div className="lg:sticky lg:top-32 space-y-12">
-              {/* Email */}
-              <div>
-                <span className="text-xs uppercase tracking-widest text-ep-gray mb-4 block">Email</span>
-                <a 
-                  href="mailto:effectivepixelproductions@gmail.com"
-                  className="text-xl text-ep-white hover:text-ep-accent transition-colors font-display"
-                >
-                  effectivepixelproductions@gmail.com
-                </a>
-              </div>
-
-              {/* Separator */}
-              <div className="sep-line" />
-
-              {/* What to expect */}
-              <div>
-                <span className="text-xs uppercase tracking-widest text-ep-gray mb-6 block">What to Expect</span>
-                <ul className="space-y-5">
-                  <li className="flex items-start gap-4">
-                    <span className="w-6 h-6 flex items-center justify-center border border-ep-accent text-ep-accent text-xs flex-shrink-0 mt-0.5">1</span>
-                    <div>
-                      <p className="text-ep-white mb-1">Quick Response</p>
-                      <p className="text-ep-gray text-sm">We typically respond within 24 hours</p>
+          <div className="flex flex-col gap-6">
+            <h2 className="accent-serif m-0 text-ep-white" style={{ fontSize: 28 }}>
+              What happens next
+            </h2>
+            <ol className="m-0 flex list-none flex-col gap-6 p-0">
+              {STEPS.map((s, i) => (
+                <li key={s.title} className="flex gap-4">
+                  <span className={`mt-1.5 h-3 w-3 shrink-0 rounded-[3px] ${s.color}`} aria-hidden="true" />
+                  <div>
+                    <div className="text-lg font-extrabold">
+                      {i + 1}. {s.title}
                     </div>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <span className="w-6 h-6 flex items-center justify-center border border-ep-accent text-ep-accent text-xs flex-shrink-0 mt-0.5">2</span>
-                    <div>
-                      <p className="text-ep-white mb-1">Discovery Call</p>
-                      <p className="text-ep-gray text-sm">We'll discuss your project scope and timeline</p>
-                    </div>
-                  </li>
-                  <li className="flex items-start gap-4">
-                    <span className="w-6 h-6 flex items-center justify-center border border-ep-accent text-ep-accent text-xs flex-shrink-0 mt-0.5">3</span>
-                    <div>
-                      <p className="text-ep-white mb-1">Custom Proposal</p>
-                      <p className="text-ep-gray text-sm">We'll provide a tailored team recommendation</p>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-
-              {/* Decorative element */}
-              <div className="hidden lg:block relative h-32">
-                <div className="absolute left-0 top-0 w-px h-full bg-gradient-to-b from-ep-accent to-transparent" />
-              </div>
-            </div>
+                    <p className="m-0 mt-1 text-[16px] leading-relaxed text-ep-silver">{s.text}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
-      </section>
-    </>
+
+        <ProjectInquiryForm />
+      </div>
+    </section>
   )
 }
