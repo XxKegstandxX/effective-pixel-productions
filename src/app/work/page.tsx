@@ -36,7 +36,7 @@ export default function Work() {
       {/* Featured project */}
       {featured && (
         <section className="pb-[clamp(80px,10vw,140px)]">
-          <div className="group block">
+          <Link href={`/work/${featured.id}`} className="group block text-ep-white">
             <div className="overflow-hidden">
               <div className="relative flex aspect-[21/9] min-h-[260px] items-end border-y border-ep-graphite bg-ep-charcoal px-5 py-6 text-xs font-bold uppercase tracking-[0.18em] text-ep-gray transition-transform duration-700 group-hover:scale-[1.02] md:px-[72px]">
                 {featured.image ? (
@@ -52,9 +52,9 @@ export default function Work() {
                 <span className="text-[clamp(32px,4vw,56px)] font-extrabold leading-none tracking-[-0.035em]">{featured.name}</span>
                 <span className="accent-serif text-[clamp(24px,2.6vw,34px)] text-ep-silver">for {featured.client}</span>
               </div>
-              <span className="text-[15px] font-medium text-ep-silver">{featured.services}</span>
+              <span className="text-base font-bold text-ep-accent-light">View project →</span>
             </div>
-          </div>
+          </Link>
         </section>
       )}
 

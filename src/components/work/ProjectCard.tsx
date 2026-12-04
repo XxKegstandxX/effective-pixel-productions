@@ -25,7 +25,7 @@ export default function ProjectCard({ p, index, useOffset = true }: { p: Project
   const c = CATEGORY_COLORS[p.category] ?? CATEGORY_COLORS.Photography
   return (
     <Link
-      href="/work"
+      href={`/work/${p.id}`}
       className="group flex min-w-0 flex-col gap-4 text-ep-white"
       style={{ flex: p.flex, marginTop: useOffset ? `clamp(0px, ${p.offset / 14.4}vw, ${p.offset}px)` : 0 }}
     >

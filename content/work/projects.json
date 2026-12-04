@@ -1,5 +1,5 @@
 {
-  "_note": "Projects shown on the homepage (first 6) and /work. image: path under /public. category: Photography, Set design, Video or Retouching. featured: the id shown full-width at the top of /work.",
+  "_note": "Projects for the homepage (first 6), /work and each /work/<id> page. image: cover photo. gallery: every photo on the project page (cover first). summary: a short paragraph about the job (optional). category: Photography, Set design, Video or Retouching.",
   "featured": "tmnt-commander",
   "featuredImage": "/images/work/mtg-tmnt-commander.jpg",
   "projects": [
@@ -8,11 +8,17 @@
       "name": "Voltron figure",
       "client": "Hasbro",
       "category": "Set design",
-      "services": "Miniature set · effects · photography",
+      "services": "Miniature sets · practical effects · photography",
       "image": "/images/work/voltron-hills.jpg",
+      "gallery": [
+        "/images/work/voltron-hills.jpg",
+        "/images/work/voltron-space.jpg",
+        "/images/work/voltron-ice-lion.jpg"
+      ],
       "ratio": "4/3",
       "flex": "1 1 560px",
-      "offset": 0
+      "offset": 0,
+      "summary": null
     },
     {
       "id": "zelda",
@@ -21,9 +27,32 @@
       "category": "Set design",
       "services": "Diorama build · photography",
       "image": "/images/work/zelda-link.jpg",
+      "gallery": [
+        "/images/work/zelda-link.jpg",
+        "/images/work/zelda-figures-group.jpg",
+        "/images/work/zelda-zelda.jpg"
+      ],
       "ratio": "4/5",
       "flex": "1 1 360px",
-      "offset": 120
+      "offset": 120,
+      "summary": null
+    },
+    {
+      "id": "star-trek",
+      "name": "Star Trek",
+      "client": "Magic: The Gathering",
+      "category": "Set design",
+      "services": "Set build · lighting · product photography",
+      "image": "/images/work/mtg-star-trek-beam-me-up.jpg",
+      "gallery": [
+        "/images/work/mtg-star-trek-beam-me-up.jpg",
+        "/images/work/mtg-star-trek-picard.jpg",
+        "/images/work/mtg-star-trek-bundle.jpg"
+      ],
+      "ratio": "1/1",
+      "flex": "1 1 420px",
+      "offset": 0,
+      "summary": null
     },
     {
       "id": "tmnt-commander",
@@ -32,31 +61,30 @@
       "category": "Set design",
       "services": "Set build · lighting · product photography",
       "image": "/images/work/mtg-tmnt-commander.jpg",
+      "gallery": [
+        "/images/work/mtg-tmnt-commander.jpg"
+      ],
       "ratio": "16/10",
-      "flex": "1 1 460px",
-      "offset": 0
+      "flex": "1 1 500px",
+      "offset": 60,
+      "summary": null
     },
     {
-      "id": "collector-cards",
-      "name": "Collector card photography",
-      "client": "Magic: The Gathering",
-      "category": "Retouching",
-      "services": "Card photography · compositing",
-      "image": "/images/work/mtg-card-glass.jpg",
-      "ratio": "1/1",
-      "flex": "1 1 380px",
-      "offset": 0
-    },
-    {
-      "id": "hobbit-scene-box",
-      "name": "The Hobbit Scene Box",
+      "id": "hobbit",
+      "name": "The Hobbit",
       "client": "Magic: The Gathering",
       "category": "Set design",
-      "services": "Set dressing · product photography",
+      "services": "Set dressing · tabletop styling · product photography",
       "image": "/images/work/mtg-hobbit-scene-box.jpg",
+      "gallery": [
+        "/images/work/mtg-hobbit-scene-box.jpg",
+        "/images/work/mtg-hobbit-draft-night.jpg",
+        "/images/work/mtg-hobbit-bundle.jpg"
+      ],
       "ratio": "3/4",
-      "flex": "1 1 320px",
-      "offset": 80
+      "flex": "1 1 340px",
+      "offset": 0,
+      "summary": null
     },
     {
       "id": "marvel-collector",
@@ -65,31 +93,29 @@
       "category": "Photography",
       "services": "Product photography",
       "image": "/images/work/mtg-marvel-collector-booster.jpg",
+      "gallery": [
+        "/images/work/mtg-marvel-collector-booster.jpg"
+      ],
       "ratio": "16/9",
       "flex": "1 1 600px",
-      "offset": 0
+      "offset": 80,
+      "summary": null
     },
     {
-      "id": "hobbit-draft-night",
-      "name": "The Hobbit Draft Night",
+      "id": "collector-cards",
+      "name": "Collector card photography",
       "client": "Magic: The Gathering",
-      "category": "Photography",
-      "services": "Tabletop styling · product photography",
-      "image": "/images/work/mtg-hobbit-draft-night.jpg",
-      "ratio": "4/3",
-      "flex": "1 1 420px",
-      "offset": 0
-    },
-    {
-      "id": "voltron-lion",
-      "name": "Voltron lion",
-      "client": "Hasbro",
-      "category": "Photography",
-      "services": "Miniature set · product photography",
-      "image": "/images/work/voltron-ice-lion.jpg",
-      "ratio": "4/5",
-      "flex": "1 1 340px",
-      "offset": 60
+      "category": "Retouching",
+      "services": "Card photography · compositing",
+      "image": "/images/work/mtg-card-glass.jpg",
+      "gallery": [
+        "/images/work/mtg-card-glass.jpg",
+        "/images/work/mtg-card-light-realms.jpg"
+      ],
+      "ratio": "1/1",
+      "flex": "1 1 440px",
+      "offset": 0,
+      "summary": null
     }
   ]
 }
