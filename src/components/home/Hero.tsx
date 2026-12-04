@@ -1,11 +1,13 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
 /**
- * Full-screen opener. Set HERO_VIDEO to a file in /public (e.g. '/video/reel.mp4')
- * once the showreel is ready; until then the hero shows a dark backdrop.
+ * Full-screen opener. HERO_IMAGE shows now; set HERO_VIDEO to a file in /public
+ * (e.g. '/video/reel.mp4') once the showreel is ready and it plays over the image.
  */
+const HERO_IMAGE = '/images/work/voltron-space.jpg'
 const HERO_VIDEO: string | null = null
-const HERO_POSTER: string | undefined = undefined
+const HERO_POSTER: string | undefined = HERO_IMAGE
 
 const PIXELS = [
   { left: '78%', top: '18%', size: 14, color: 'bg-deliver', opacity: 0.9, duration: '6s', delay: '0s' },
@@ -20,6 +22,7 @@ export default function Hero() {
   return (
     <section className="relative flex min-h-[100svh] flex-col overflow-hidden">
       <div className="absolute inset-0 bg-ep-charcoal" />
+      <Image src={HERO_IMAGE} alt="" fill priority sizes="100vw" className="object-cover object-[50%_35%] opacity-80" />
       {HERO_VIDEO && (
         <video
           className="absolute inset-0 h-full w-full object-cover"
@@ -38,7 +41,7 @@ export default function Hero() {
         className="absolute inset-0"
         style={{
           background:
-            'linear-gradient(180deg, rgba(14,11,20,0.55) 0%, rgba(14,11,20,0) 30%, rgba(14,11,20,0.2) 55%, #0E0B14 100%)',
+            'linear-gradient(180deg, rgba(14,11,20,0.6) 0%, rgba(14,11,20,0.1) 28%, rgba(14,11,20,0.45) 58%, #0E0B14 100%)',
         }}
       />
       {PIXELS.map((p, i) => (

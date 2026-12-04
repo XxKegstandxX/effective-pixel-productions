@@ -19,7 +19,7 @@ export default function WorkGrid({ projects }: { projects: Project[] }) {
   return (
     <>
       <div role="group" aria-label="Filter projects by type" className="mb-14 flex flex-wrap gap-2.5">
-        {FILTERS.map((f) => {
+        {FILTERS.filter((f) => f.label === 'All' || projects.some((p) => p.category === f.label)).map((f) => {
           const on = cat === f.label
           return (
             <button

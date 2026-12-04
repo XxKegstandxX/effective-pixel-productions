@@ -1,14 +1,95 @@
 {
-  "_note": "Add real projects here. image: path under /public (e.g. /images/work/acme-hero.jpg); leave null to show a placeholder. category must be one of Photography, Set design, Video, Retouching.",
-  "featured": "project-1",
+  "_note": "Projects shown on the homepage (first 6) and /work. image: path under /public. category: Photography, Set design, Video or Retouching. featured: the id shown full-width at the top of /work.",
+  "featured": "tmnt-commander",
+  "featuredImage": "/images/work/mtg-tmnt-commander.jpg",
   "projects": [
-    { "id": "project-1", "name": "Project name", "client": "Client", "category": "Photography", "services": "Product photography · retouching", "image": null, "ratio": "4/3", "flex": "1 1 560px", "offset": 0 },
-    { "id": "project-2", "name": "Project name", "client": "Client", "category": "Set design", "services": "Set build · photography", "image": null, "ratio": "4/5", "flex": "1 1 360px", "offset": 120 },
-    { "id": "project-3", "name": "Project name", "client": "Client", "category": "Video", "services": "Video · editing", "image": null, "ratio": "16/10", "flex": "1 1 460px", "offset": 0 },
-    { "id": "project-4", "name": "Project name", "client": "Client", "category": "Photography", "services": "Lifestyle photography · wardrobe · hair and makeup", "image": null, "ratio": "1/1", "flex": "1 1 380px", "offset": 0 },
-    { "id": "project-5", "name": "Project name", "client": "Client", "category": "Retouching", "services": "Compositing · color", "image": null, "ratio": "3/4", "flex": "1 1 320px", "offset": 80 },
-    { "id": "project-6", "name": "Project name", "client": "Client", "category": "Set design", "services": "Custom build · sculpting", "image": null, "ratio": "16/9", "flex": "1 1 600px", "offset": 0 },
-    { "id": "project-7", "name": "Project name", "client": "Client", "category": "Photography", "services": "E-commerce · high-volume", "image": null, "ratio": "4/3", "flex": "1 1 420px", "offset": 0 },
-    { "id": "project-8", "name": "Project name", "client": "Client", "category": "Video", "services": "Social cutdowns · stop motion", "image": null, "ratio": "4/5", "flex": "1 1 340px", "offset": 60 }
+    {
+      "id": "voltron",
+      "name": "Voltron figure",
+      "client": "Hasbro",
+      "category": "Set design",
+      "services": "Miniature set · effects · photography",
+      "image": "/images/work/voltron-hills.jpg",
+      "ratio": "4/3",
+      "flex": "1 1 560px",
+      "offset": 0
+    },
+    {
+      "id": "zelda",
+      "name": "The Legend of Zelda 6-inch figures",
+      "client": "Hasbro",
+      "category": "Set design",
+      "services": "Diorama build · photography",
+      "image": "/images/work/zelda-link.jpg",
+      "ratio": "4/5",
+      "flex": "1 1 360px",
+      "offset": 120
+    },
+    {
+      "id": "tmnt-commander",
+      "name": "Turtle Power! Commander Deck",
+      "client": "Magic: The Gathering",
+      "category": "Set design",
+      "services": "Set build · lighting · product photography",
+      "image": "/images/work/mtg-tmnt-commander.jpg",
+      "ratio": "16/10",
+      "flex": "1 1 460px",
+      "offset": 0
+    },
+    {
+      "id": "collector-cards",
+      "name": "Collector card photography",
+      "client": "Magic: The Gathering",
+      "category": "Retouching",
+      "services": "Card photography · compositing",
+      "image": "/images/work/mtg-card-glass.jpg",
+      "ratio": "1/1",
+      "flex": "1 1 380px",
+      "offset": 0
+    },
+    {
+      "id": "hobbit-scene-box",
+      "name": "The Hobbit Scene Box",
+      "client": "Magic: The Gathering",
+      "category": "Set design",
+      "services": "Set dressing · product photography",
+      "image": "/images/work/mtg-hobbit-scene-box.jpg",
+      "ratio": "3/4",
+      "flex": "1 1 320px",
+      "offset": 80
+    },
+    {
+      "id": "marvel-collector",
+      "name": "Marvel Super Heroes Collector Boosters",
+      "client": "Magic: The Gathering",
+      "category": "Photography",
+      "services": "Product photography",
+      "image": "/images/work/mtg-marvel-collector-booster.jpg",
+      "ratio": "16/9",
+      "flex": "1 1 600px",
+      "offset": 0
+    },
+    {
+      "id": "hobbit-draft-night",
+      "name": "The Hobbit Draft Night",
+      "client": "Magic: The Gathering",
+      "category": "Photography",
+      "services": "Tabletop styling · product photography",
+      "image": "/images/work/mtg-hobbit-draft-night.jpg",
+      "ratio": "4/3",
+      "flex": "1 1 420px",
+      "offset": 0
+    },
+    {
+      "id": "voltron-lion",
+      "name": "Voltron lion",
+      "client": "Hasbro",
+      "category": "Photography",
+      "services": "Miniature set · product photography",
+      "image": "/images/work/voltron-ice-lion.jpg",
+      "ratio": "4/5",
+      "flex": "1 1 340px",
+      "offset": 60
+    }
   ]
 }

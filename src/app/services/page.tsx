@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Link from 'next/link'
 import serviceData from '../../../content/home/services.json'
 
@@ -65,9 +66,8 @@ export default function Services() {
                   {s.name}
                 </h2>
                 <p className="m-0 text-xl leading-relaxed text-ep-mist">{s.desc}</p>
-                {/* Behind-the-scenes photo for this service goes here */}
-                <div className="mt-4 flex aspect-[4/3] items-end rounded-ep border border-ep-graphite bg-ep-charcoal p-4 text-xs font-bold uppercase tracking-[0.18em] text-ep-gray">
-                  Photo coming soon
+                <div className="relative mt-4 aspect-[4/3] overflow-hidden rounded-ep border border-ep-graphite bg-ep-charcoal">
+                  <Image src={s.image} alt={s.imageAlt} fill sizes="(min-width: 768px) 460px, 100vw" className="object-cover" />
                 </div>
               </div>
               <div className="grid min-w-0 flex-[999_1_480px] content-start gap-x-10 gap-y-12 sm:grid-cols-2">

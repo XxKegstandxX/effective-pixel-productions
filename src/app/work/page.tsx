@@ -40,7 +40,7 @@ export default function Work() {
             <div className="overflow-hidden">
               <div className="relative flex aspect-[21/9] min-h-[260px] items-end border-y border-ep-graphite bg-ep-charcoal px-5 py-6 text-xs font-bold uppercase tracking-[0.18em] text-ep-gray transition-transform duration-700 group-hover:scale-[1.02] md:px-[72px]">
                 {featured.image ? (
-                  <Image src={featured.image} alt={`${featured.name} for ${featured.client}`} fill priority sizes="100vw" className="object-cover" />
+                  <Image src={workData.featuredImage ?? featured.image} alt={`${featured.name} for ${featured.client}`} fill priority sizes="100vw" className="object-cover" />
                 ) : (
                   'Featured project image coming soon'
                 )}

@@ -16,7 +16,9 @@
             "Production planning"
           ]
         }
-      ]
+      ],
+      "image": "/images/work/mtg-hobbit-bundle.jpg",
+      "imageAlt": "The Hobbit bundle styled on a rocky cave set"
     },
     {
       "id": "produce",
@@ -65,7 +67,9 @@
             "Miniatures and models"
           ]
         }
-      ]
+      ],
+      "image": "/images/work/zelda-figures-group.jpg",
+      "imageAlt": "Zelda figures posed in a forest diorama"
     },
     {
       "id": "manage",
@@ -83,7 +87,9 @@
             "Client approvals on set"
           ]
         }
-      ]
+      ],
+      "image": "/images/work/mtg-hobbit-draft-night.jpg",
+      "imageAlt": "The Hobbit Draft Night box on a styled tavern table"
     },
     {
       "id": "deliver",
@@ -101,7 +107,9 @@
             "High-volume workflows"
           ]
         }
-      ]
+      ],
+      "image": "/images/work/mtg-card-light-realms.jpg",
+      "imageAlt": "Foil Magic card photographed against a blue backdrop"
     }
   ]
 }

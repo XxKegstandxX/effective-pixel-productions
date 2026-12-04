@@ -1,5 +1,6 @@
 'use client'
 
+import Image from 'next/image'
 import { useState } from 'react'
 import serviceData from '../../../content/home/services.json'
 import SectionLabel from '@/components/home/SectionLabel'
@@ -55,9 +56,8 @@ export default function Services() {
                     {s.items}
                   </p>
                 </div>
-                {/* Behind-the-scenes image for this service goes here */}
-                <div className="flex aspect-video items-end rounded-ep border border-ep-graphite bg-ep-charcoal p-4 text-xs font-bold uppercase tracking-[0.18em] text-ep-gray">
-                  Photo coming soon
+                <div className="relative aspect-video overflow-hidden rounded-ep border border-ep-graphite bg-ep-charcoal">
+                  <Image src={s.image} alt={s.imageAlt} fill sizes="(min-width: 768px) 45vw, 100vw" className="object-cover" />
                 </div>
               </div>
             </div>
