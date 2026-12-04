@@ -2,7 +2,8 @@
 
 import { useState } from 'react'
 
-// Same Formspree form the old contact page used, so messages keep arriving where they did.
+// Primary: our own /api/inquiry route (emails al@ through Resend).
+// Fallback: the old Formspree form, used only if the site's Resend key isn't set up yet.
 const FORMSPREE_URL = 'https://formspree.io/f/xzdvpdbj'
 
 const FIELDS = [
@@ -22,12 +23,13 @@ export default function ProjectInquiryForm() {
     e.preventDefault()
     const form = e.currentTarget
     setStatus('sending')
+    const payload = JSON.stringify(Object.fromEntries(new FormData(form)))
+    const headers = { Accept: 'application/json', 'Content-Type': 'application/json' }
     try {
-      const res = await fetch(FORMSPREE_URL, {
-        method: 'POST',
-        headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
-        body: JSON.stringify(Object.fromEntries(new FormData(form))),
-      })
+      let res = await fetch('/api/inquiry', { method: 'POST', headers, body: payload })
+      if (res.status === 503) {
+        res = await fetch(FORMSPREE_URL, { method: 'POST', headers, body: payload })
+      }
       if (!res.ok) throw new Error(String(res.status))
       form.reset()
       setStatus('sent')
@@ -46,7 +48,14 @@ export default function ProjectInquiryForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="grid min-w-0 flex-[1_1_520px] grid-cols-1 gap-x-8 gap-y-7 sm:grid-cols-2">
+    <form onSubmit={onSubmit} className="relative grid min-w-0 flex-[1_1_520px] grid-cols-1 gap-x-8 gap-y-7 sm:grid-cols-2">
+      {/* Spam trap: hidden from people, bots tend to fill it in */}
+      <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
+        <label>
+          Website
+          <input name="website" type="text" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       {FIELDS.map((f) => (
         <label key={f.name} className="flex flex-col gap-2 text-[13px] font-bold uppercase tracking-[0.06em] text-ep-silver">
           {f.label}
