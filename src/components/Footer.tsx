@@ -7,7 +7,7 @@ export default function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-ep-graphite">
       <div className="mx-auto grid max-w-[1280px] gap-12 px-5 pb-10 pt-16 md:grid-cols-12 md:px-[72px]">
-        <div className="md:col-span-6">
+        <div className="md:col-span-5">
           <Link href="/" className="inline-flex items-center gap-3 text-ep-white">
             <Mark size={26} />
             <span className="text-lg font-extrabold tracking-[-0.02em]">Effective Pixel</span>
@@ -27,11 +27,11 @@ export default function Footer() {
           </ul>
         </div>
 
-        <div className="md:col-span-3">
+        <div className="md:col-span-4">
           <p className="mb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-ep-gray">Get in touch</p>
           <a
             href={`mailto:${EMAIL}`}
-            className="break-all text-[15px] font-bold text-ep-white underline decoration-deliver decoration-2 underline-offset-4 transition-colors hover:text-ep-accent-light"
+            className="[overflow-wrap:anywhere] text-[15px] font-bold text-ep-white underline decoration-deliver decoration-2 underline-offset-4 transition-colors hover:text-ep-accent-light"
           >
             {EMAIL}
           </a>

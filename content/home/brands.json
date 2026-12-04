@@ -1,0 +1,94 @@
+{
+  "clients": [
+    {
+      "name": "Nerf",
+      "logo": "nerf.png",
+      "width": 155,
+      "height": 71
+    },
+    {
+      "name": "Baby Alive",
+      "logo": "baby-alive.png",
+      "width": 75,
+      "height": 76
+    },
+    {
+      "name": "Mr. Potato Head",
+      "logo": "mr-potato-head.png",
+      "width": 107,
+      "height": 76
+    },
+    {
+      "name": "Furby",
+      "logo": "furby.png",
+      "width": 154,
+      "height": 71
+    },
+    {
+      "name": "Play-Doh",
+      "logo": "play-doh.png",
+      "width": 155,
+      "height": 71
+    },
+    {
+      "name": "G.I. Joe",
+      "logo": "gi-joe.png",
+      "width": 211,
+      "height": 52
+    },
+    {
+      "name": "Transformers",
+      "logo": "transformers.png",
+      "width": 209,
+      "height": 53
+    },
+    {
+      "name": "Disney",
+      "logo": "disney.png",
+      "width": 163,
+      "height": 67
+    },
+    {
+      "name": "Star Wars",
+      "logo": "star-wars.png",
+      "width": 159,
+      "height": 69
+    },
+    {
+      "name": "Marvel",
+      "logo": "marvel.png",
+      "width": 222,
+      "height": 49
+    },
+    {
+      "name": "Magic: The Gathering",
+      "logo": "magic-the-gathering.png",
+      "width": 184,
+      "height": 60
+    },
+    {
+      "name": "Square Enix",
+      "logo": "square-enix.png",
+      "width": 325,
+      "height": 34
+    },
+    {
+      "name": "CVS",
+      "logo": "cvs.png",
+      "width": 149,
+      "height": 74
+    },
+    {
+      "name": "L.L.Bean",
+      "logo": "ll-bean.png",
+      "width": 231,
+      "height": 48
+    },
+    {
+      "name": "Lands' End",
+      "logo": "lands-end.png",
+      "width": 144,
+      "height": 76
+    }
+  ]
+}

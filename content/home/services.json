@@ -1,0 +1,28 @@
+{
+  "services": [
+    {
+      "id": "consult",
+      "name": "Consult",
+      "desc": "We start with what the images need to do. Creative direction, concepts, mood boards, shot lists and budgets, worked out with you before a single light goes up.",
+      "items": "Creative direction · concepts · shot lists · budgets"
+    },
+    {
+      "id": "produce",
+      "name": "Produce",
+      "desc": "Photography and video in our studio or on location, with sets designed and built for your products.",
+      "items": "Photo · video · set design and builds · wardrobe · hair and makeup · product styling · sculpting"
+    },
+    {
+      "id": "manage",
+      "name": "Manage",
+      "desc": "Producers run crew, talent, scheduling, props and approvals, so your team doesn't have to chase anyone.",
+      "items": "Production management · crew and talent · scheduling · approvals"
+    },
+    {
+      "id": "deliver",
+      "name": "Deliver",
+      "desc": "Retouching, color and compositing, with final files in every format and size you need, on the date we promised.",
+      "items": "Retouching · color · compositing · high-volume delivery"
+    }
+  ]
+}
