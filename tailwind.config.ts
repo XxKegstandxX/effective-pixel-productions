@@ -9,26 +9,37 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Rich, moody palette
+        // Effective Pixel brand (see Design System "Effective Pixel").
+        // The ep-* names are kept so existing pages pick up the new palette.
         'ep': {
-          'black': '#0c0c0c',
-          'charcoal': '#161616',
-          'slate': '#1e1e1e',
-          'graphite': '#2a2a2a',
-          'gray': '#525252',
-          'silver': '#9a9a9a',
-          'mist': '#e8e6e3',
-          'cream': '#f4f2ef',
-          'white': '#fafaf9',
-          // Sophisticated sage accent
-          'accent': '#7d8c7a',
-          'accent-light': '#9aab96',
-          'accent-dark': '#5c6b59',
-        }
+          'black': '#0E0B14',      // ground
+          'charcoal': '#17121F',   // surface
+          'slate': '#211A2C',      // surface-raised
+          'graphite': '#2A2236',   // line
+          'line-strong': '#5C5170',
+          'gray': '#8B829C',       // quiet text (passes 4.5:1 on ground)
+          'silver': '#A79FB8',     // muted text
+          'mist': '#C9C2D6',
+          'cream': '#F4F1FA',
+          'white': '#F4F1FA',      // ink
+          'accent': '#2DB0F5',     // deliver blue = action color
+          'accent-light': '#5CC6FA',
+          'accent-dark': '#0B6FA8',
+        },
+        // The four squares: one color per service
+        'consult': { DEFAULT: '#D3207F', text: '#F062AE' },
+        'produce': { DEFAULT: '#8E2DE2', text: '#B57CF2' },
+        'manage': { DEFAULT: '#6A4BF0', text: '#9C8CFF' },
+        'deliver': { DEFAULT: '#2DB0F5', text: '#5CC6FA' },
       },
       fontFamily: {
-        'display': ['var(--font-syne)', 'sans-serif'],
-        'body': ['var(--font-outfit)', 'sans-serif'],
+        'display': ['var(--font-manrope)', 'system-ui', 'sans-serif'],
+        'body': ['var(--font-manrope)', 'system-ui', 'sans-serif'],
+        'serif': ['var(--font-serif)', 'Georgia', 'serif'],
+      },
+      borderRadius: {
+        'ep': '10px',
+        'ep-lg': '20px',
       },
       fontSize: {
         'display-2xl': ['7rem', { lineHeight: '0.9', letterSpacing: '-0.03em' }],
@@ -44,6 +55,8 @@ const config: Config = {
         'slide-in-left': 'slideInLeft 0.8s ease-out forwards',
         'reveal': 'reveal 1s ease-out forwards',
         'float': 'float 6s ease-in-out infinite',
+        'marquee': 'marquee 60s linear infinite',
+        'blink': 'blink 2.4s ease-in-out infinite',
       },
       keyframes: {
         fadeIn: {
@@ -69,6 +82,14 @@ const config: Config = {
         float: {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-10px)' },
+        },
+        marquee: {
+          from: { transform: 'translateX(0)' },
+          to: { transform: 'translateX(-50%)' },
+        },
+        blink: {
+          '0%, 100%': { opacity: '0.3' },
+          '50%': { opacity: '1' },
         },
       },
     },

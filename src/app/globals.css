@@ -14,19 +14,38 @@
   ::selection {
     @apply bg-ep-accent/40 text-ep-white;
   }
+
+  /* Headlines: heavy and tight, per the brand system */
+  .font-display {
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2DB0F5;
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @layer components {
   .btn-primary {
     @apply inline-flex items-center justify-center gap-3 px-8 py-4 
-           bg-ep-accent text-ep-white font-body text-sm tracking-wide uppercase
+           bg-ep-accent text-ep-black font-body text-sm font-extrabold tracking-wide uppercase rounded-ep
            transition-all duration-500 ease-out
            hover:bg-ep-accent-light hover:gap-5;
   }
   
   .btn-outline {
     @apply inline-flex items-center justify-center gap-3 px-8 py-4 
-           border border-ep-silver/30 text-ep-white font-body text-sm tracking-wide uppercase
+           border border-ep-line-strong text-ep-white font-body text-sm font-bold tracking-wide uppercase rounded-ep
            transition-all duration-500 ease-out
            hover:border-ep-accent hover:text-ep-accent hover:gap-5;
   }
@@ -82,6 +101,15 @@
 }
 
 @layer utilities {
+  /* The italic serif accent word in headlines: "From first idea *to* final files." */
+  .accent-serif {
+    font-family: var(--font-serif), Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    font-size: 1.08em;
+  }
+
   .text-balance {
     text-wrap: balance;
   }

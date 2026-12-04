@@ -1,52 +1,54 @@
 import Link from 'next/link'
+import Mark from '@/components/Mark'
+
+const EMAIL = 'al@effectivepixelproductions.com'
 
 export default function Footer() {
   return (
-    <footer className="bg-ep-charcoal">
-      {/* Top accent line */}
-      <div className="sep-line-accent" />
-      
-      <div className="px-6 md:px-12 lg:px-20 xl:px-32 py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
-          {/* Brand + tagline */}
-          <div className="lg:col-span-5">
-            <Link href="/" className="font-display text-2xl tracking-tight text-ep-white inline-block mb-6">
-              Effective Pixel Productions<span className="text-ep-accent">.</span>
-            </Link>
-            <p className="text-ep-silver text-sm leading-relaxed max-w-sm">
-              Elite commercial photography and production for brands that demand excellence.
-            </p>
-          </div>
-
-          {/* Navigation */}
-          <div className="lg:col-span-3">
-            <p className="text-xs uppercase tracking-widest text-ep-gray mb-6">Navigate</p>
-            <div className="flex flex-col gap-4">
-              <Link href="/" className="text-ep-silver hover:text-ep-white transition-colors text-sm">Home</Link>
-              <Link href="/services" className="text-ep-silver hover:text-ep-white transition-colors text-sm">Services</Link>
-              <Link href="/team" className="text-ep-silver hover:text-ep-white transition-colors text-sm">Team</Link>
-              <Link href="/contact" className="text-ep-silver hover:text-ep-white transition-colors text-sm">Contact</Link>
-            </div>
-          </div>
-
-          {/* Contact */}
-          <div className="lg:col-span-4">
-            <p className="text-xs uppercase tracking-widest text-ep-gray mb-6">Get in Touch</p>
-            <a 
-              href="mailto:effectivepixelproductions@gmail.com" 
-              className="text-ep-white hover:text-ep-accent transition-colors text-lg font-display"
-            >
-              effectivepixelproductions@gmail.com
-            </a>
-          </div>
+    <footer className="relative overflow-hidden border-t border-ep-graphite">
+      <div className="mx-auto grid max-w-[1280px] gap-12 px-5 pb-10 pt-16 md:grid-cols-12 md:px-[72px]">
+        <div className="md:col-span-6">
+          <Link href="/" className="inline-flex items-center gap-3 text-ep-white">
+            <Mark size={26} />
+            <span className="text-lg font-extrabold tracking-[-0.02em]">Effective Pixel</span>
+          </Link>
+          <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-ep-silver">
+            Creative agency. We consult, produce, manage and deliver.
+          </p>
         </div>
 
-        {/* Bottom */}
-        <div className="sep-line mt-16 mb-8" />
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-ep-gray">
-          <p>© {new Date().getFullYear()} Effective Pixel Productions</p>
-          <p className="text-ep-accent">Creating exceptional imagery</p>
+        <div className="md:col-span-3">
+          <p className="mb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-ep-gray">Navigate</p>
+          <ul className="flex flex-col gap-3 text-[15px]">
+            <li><Link href="/work" className="text-ep-silver transition-colors hover:text-ep-white">Work</Link></li>
+            <li><Link href="/services" className="text-ep-silver transition-colors hover:text-ep-white">Services</Link></li>
+            <li><Link href="/team" className="text-ep-silver transition-colors hover:text-ep-white">Team</Link></li>
+            <li><Link href="/contact" className="text-ep-silver transition-colors hover:text-ep-white">Contact</Link></li>
+          </ul>
         </div>
+
+        <div className="md:col-span-3">
+          <p className="mb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-ep-gray">Get in touch</p>
+          <a
+            href={`mailto:${EMAIL}`}
+            className="break-all text-[15px] font-bold text-ep-white underline decoration-deliver decoration-2 underline-offset-4 transition-colors hover:text-ep-accent-light"
+          >
+            {EMAIL}
+          </a>
+        </div>
+      </div>
+
+      {/* Oversized faded wordmark */}
+      <div
+        aria-hidden="true"
+        className="mx-auto max-w-[1280px] select-none whitespace-nowrap px-5 text-[clamp(64px,14.5vw,216px)] font-extrabold leading-[0.8] tracking-[-0.06em] text-ep-charcoal md:px-[72px]"
+      >
+        Effective Pixel
+      </div>
+
+      <div className="mx-auto flex max-w-[1280px] flex-col justify-between gap-3 px-5 py-8 text-[13px] text-ep-gray md:flex-row md:px-[72px]">
+        <p>© {new Date().getFullYear()} Effective Pixel LLC</p>
+        <p>Lincoln, Rhode Island</p>
       </div>
     </footer>
   )
