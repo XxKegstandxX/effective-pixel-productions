@@ -2,7 +2,7 @@
   "studioLead": {
     "id": "al-iannucci",
     "name": "Al Iannucci",
-    "title": "Studio Manager / Digital Technician / Prop Builder",
+    "title": "Owner / Creative Director",
     "bio": "With over 12 years of experience in commercial photography production, I've had the privilege of working with some of the world's most recognized brands. My role spans digital technical direction, prop building, and overall studio management—ensuring every shoot runs seamlessly from concept to final delivery. I'd love to introduce you to my incredible team.",
     "photo": "al-iannucci.jpg"
   },
@@ -10,145 +10,196 @@
     {
       "id": "photographers",
       "title": "Photographers",
-      "description": "Expert product and lifestyle photographers",
+      "description": "Product, lifestyle and campaign photography.",
       "categoryImage": "photographers-bg.jpg",
       "vendors": [
         {
-          "id": "corey-martineau",
-          "name": "Corey Martineau",
-          "bio": "Brief bio about their experience, specialties, and notable work...",
-          "photo": "corey-martineau.jpg"
-        },
-        {
-          "id": "michelle-carpenter",
-          "name": "Michelle Carpenter",
-          "bio": "Michelle Carpenter is a commercial photographer specializing in product imagery for luxury, consumer, and technology brands. Her work is defined by lighting precision, visual clarity, and a disciplined creative approach—crafted for products that demand accuracy and elevated presentation across print, digital, and retail platforms. Since 2012, Michelle has been an integral part of Hasbro Global Photo Studios, creating visual marketing imagery across multiple brands. Her experience in high-volume studio environments has shaped a production-savvy mindset and deep understanding of how imagery must function at scale while honoring each brand's unique visual language. With a strong foundation in controlled studio lighting and color management, Michelle creates imagery that highlights form, texture, and finish with intention. Her lighting style is clean and sculptural, designed to enhance premium surfaces and fine details while maintaining color accuracy—essential for products positioned at the top of their category. Known for her collaborative presence on set, Michelle works seamlessly with creative directors, designers, and production teams to translate brand vision into imagery that performs. Her process is efficient, thoughtful, and built for environments where expectations are high.",
-          "photo": "michelle-carpenter.jpg"
-        },
-        {
           "id": "diego-correal",
           "name": "Diego Correal",
-          "bio": "Diego was born in Bogotá, Colombia, and raised in Central Falls, Rhode Island. Growing up, art and chess were significant parts of his life — tools for strategy and creative problem-solving that would later shape how he approaches every shoot.\n\nHis journey into photography began at the Hallmark Institute of Photography, followed by an associate degree in Studio Fine Arts from the Community College of Rhode Island. After college, he moved to New York City, where he assisted top photographers on projects for MTV, Hearst Publishing, Forbes, 60 Minutes, New Era, and Inked Magazine.\n\nDiego returned to Rhode Island for freelance work before joining Hasbro full-time in 2016, producing industry-leading images for packaging, eCommerce, and advertising across some of the world's most recognizable brands.",
-          "photo": "diego-correal.jpg"
+          "bio": "Diego was born in Bogotá, Colombia, and raised in Central Falls, Rhode Island. Growing up, art and chess were significant parts of his life — tools for strategy and creative problem-solving that would later shape how he approaches every shoot.\n\nHis journey into photography began at the Hallmark Institute of Photography, followed by an associate degree in Studio Fine Arts from the Community College of Rhode Island. After college, he moved to New York City, where he assisted top photographers on projects for MTV, Hearst Publishing, Forbes, 60 Minutes, New Era, and Inked Magazine.\n\nDiego returned to Rhode Island for freelance work before joining Hasbro full-time in 2016, where he produced industry-leading images for packaging, eCommerce, and advertising across some of the world's most recognizable brands.",
+          "photo": "diego-correal.jpg",
+          "role": "Photographer"
         },
         {
-          "id": "matthew-cohen",
-          "name": "Matthew Cohen",
-          "bio": "Brief bio about their experience, specialties, and notable work...",
-          "photo": "matthew-cohen.jpg"
+          "id": "john-tavares",
+          "name": "John Tavares",
+          "bio": "",
+          "photo": null,
+          "role": "Photographer"
+        },
+        {
+          "id": "corey-martineau",
+          "name": "Corey Martineau",
+          "bio": "",
+          "photo": "corey-martineau.jpg",
+          "role": "Photographer"
         }
       ]
     },
     {
       "id": "producers",
       "title": "Producers",
-      "description": "Production management and coordination",
+      "description": "Planning, budgets, crew and approvals, start to finish.",
       "categoryImage": "producers-bg.jpg",
       "vendors": [
         {
           "id": "biannette-pichardo",
-          "name": "Biannette Pichardo",
-          "bio": "Biannette Pichardo brings a strong blend of creative production leadership and strategic communications experience. At Hasbro, Shes led photography productions, strengthened project management capabilities, and contributed to the success of the Global Photo Studio by building relationships with key brand partners, supporting new initiatives, and delivering innovative ideas. Previously, as a Public Relations Specialist at 829 Studios, she thrived in a fast-paced agency environment, developing media materials, collaborating across teams, and managing diverse client needs. She also achieved a major career milestone by co-leading a large-scale client event with The Pedro Martinez Foundation, driving media engagement, awareness, attendance, and sponsorship support.",
-          "photo": "biannette-pichardo.jpg"
+          "name": "Bianette Pichardo",
+          "bio": "Biannette Pichardo brings a strong blend of creative production leadership and strategic communications experience. At Hasbro, she led photography productions, strengthened project management capabilities, and contributed to the success of the Global Photo Studio by building relationships with key brand partners, supporting new initiatives, and delivering innovative ideas. Previously, as a Public Relations Specialist at 829 Studios, she thrived in a fast-paced agency environment, developing media materials, collaborating across teams, and managing diverse client needs. She also achieved a major career milestone by co-leading a large-scale client event with The Pedro Martinez Foundation, driving media engagement, awareness, attendance, and sponsorship support.",
+          "photo": "biannette-pichardo.jpg",
+          "role": "Producer"
         },
         {
           "id": "tony-cervantes",
           "name": "Tony Cervantes",
-          "bio": "Brief bio about their experience, specialties, and notable work...",
-          "photo": "tony-cervantes.jpg"
+          "bio": "",
+          "photo": "tony-cervantes.jpg",
+          "role": "Producer / Video"
         }
       ]
     },
     {
       "id": "set-designers",
       "title": "Set Designers",
-      "description": "Creative set design and construction",
+      "description": "Sets and environments designed and built for your products.",
       "categoryImage": "set-designers-bg.jpg",
       "vendors": [
         {
           "id": "jamie-howarth",
           "name": "Jamie Howarth",
-          "bio": "Jamie is a creative set dresser and designer with six plus years of specialized experience bringing brand stories to life through meticulously crafted environments. Currently working with Hasbro Photo Studios, she designs and builds immersive sets for some of the world’s most recognizable brands, including Magic: The Gathering, Marvel, and Monopoly. Jamie works directly with brand members to ensure every detail aligns with their vision and delivers exactly what they’re looking for. Over the course of her career, Jamie has partnered with more than 20 major brands, having previously worked with Lands’ End and L.L.Bean. With a keen eye for detail and a passion for translating brand identity into tangible, visually compelling spaces, Jamie continues to elevate product photography and brand storytelling through thoughtful set design.",
-          "photo": "jamie-howarth.jpg"
+          "bio": "Jamie is a creative set dresser and designer with six plus years of specialized experience bringing brand stories to life through meticulously crafted environments. At Hasbro Photo Studios, she designed and built immersive sets for some of the world’s most recognizable brands, including Magic: The Gathering, Marvel, and Monopoly. Jamie works directly with brand members to ensure every detail aligns with their vision and delivers exactly what they’re looking for. Over the course of her career, Jamie has partnered with more than 20 major brands, having previously worked with Lands’ End and L.L.Bean. With a keen eye for detail and a passion for translating brand identity into tangible, visually compelling spaces, Jamie continues to elevate product photography and brand storytelling through thoughtful set design.",
+          "photo": "jamie-howarth.jpg",
+          "role": "Set Designer"
         },
         {
           "id": "traci-gruttadauria",
           "name": "Traci Gruttadauria",
-          "bio": "With over 11 years of experience in the industry, Traci is a set designer and product stylist with a passion for creating beautiful, functional spaces and objects. Her background spans from hand painting, soft styling, model making, sculpting, and color/paint consulting, giving her a versatile, hands-on approach to every project. She has a strong love for woodworking and construction. Although she studied metalsmithing and jewelry design, she discovered my true passion lies in building, constructing, and bringing ideas to life. She loves making things both beautiful and highly functional, no matter the medium. Design, home décor, and spacial organizing are at the heart of her work, along with a deep love for problem-solving. She feels fortunate to do work she truly loves - work that challenges her creatively and allows her to show up every day with a smile.",
-          "photo": "traci-gruttadauria.jpg"
+          "bio": "With over 11 years of experience in the industry, Traci is a set designer and product stylist with a passion for creating beautiful, functional spaces and objects. Her background spans from hand painting, soft styling, model making, sculpting, and color/paint consulting, giving her a versatile, hands-on approach to every project. She has a strong love for woodworking and construction. Although she studied metalsmithing and jewelry design, she discovered her true passion lies in building, constructing, and bringing ideas to life. She loves making things both beautiful and highly functional, no matter the medium. Design, home décor, and spatial organizing are at the heart of her work, along with a deep love for problem-solving. She feels fortunate to do work she truly loves - work that challenges her creatively and allows her to show up every day with a smile.",
+          "photo": "traci-gruttadauria.jpg",
+          "role": "Set Designer / Product Stylist"
         }
       ]
     },
     {
       "id": "wardrobe-stylists",
       "title": "Wardrobe Stylists",
-      "description": "Fashion and wardrobe styling",
+      "description": "Wardrobe for talent, from kids to campaign leads.",
       "categoryImage": "wardrobe-bg.jpg",
       "vendors": [
         {
           "id": "serena-gaitskell",
           "name": "Serena Gaitskell",
-          "bio": "British born fashion stylist Serena Gaitskell launched her career in fashion covering the runway shows in Paris, Milan, London and New York and wrote and styled her way across London's media including The Independent, Drapers and The Sunday Express as Fashion Editor.Now based in Rhode Island, with a six year stint in San Francisco writing for Women's Wear Daily and the San Francisco Design Center, Serena styles commercially for television, web and print as well as for the movie industry. When not dressing extras for Woody Allen or Wes Anderson or turning regular pint-sized people into cool, streetwise urchins or mini fashionistas, Serena enjoys the New England coastline with her husband Rick and three children Portia, Luc and Minty.",
-          "photo": "serena-gaitskell.jpg"
+          "bio": "British born fashion stylist Serena Gaitskell launched her career in fashion covering the runway shows in Paris, Milan, London and New York and wrote and styled her way across London's media including The Independent, Drapers and The Sunday Express as Fashion Editor. Now based in Rhode Island, with a six year stint in San Francisco writing for Women's Wear Daily and the San Francisco Design Center, Serena styles commercially for television, web and print as well as for the movie industry. When not dressing extras for Woody Allen or Wes Anderson or turning regular pint-sized people into cool, streetwise urchins or mini fashionistas, Serena enjoys the New England coastline with her husband Rick and three children Portia, Luc and Minty.",
+          "photo": "serena-gaitskell.jpg",
+          "role": "Wardrobe Stylist"
         },
         {
           "id": "brianna-moon",
           "name": "Brianna Moon",
           "bio": "Brianna Moon is a New England based fashion stylist and creative director shaping stories through style. With a background in apparel and accessory design, she brings both a designer’s precision and an artist’s intuition to every project. Her work spans editorial, e commerce, lookbooks, and brand campaigns, including freelance styling for Hasbro. Known for blending vintage influence with modern vision, Brianna creates imagery that feels cinematic, thoughtful, and deeply human. Rooted in emotion, nostalgia, and lived experience, her approach transforms clothing into connection and visual concepts into meaningful storytelling. Inspired by motherhood and the beauty found within chaos, she creates work that invites feeling first and fashion second. Based in New England and available worldwide, Brianna collaborates with brands and creatives who value individuality, depth, and soul led storytelling.",
-          "photo": "brianna-moon.jpg"
+          "photo": "brianna-moon.jpg",
+          "role": "Wardrobe Stylist / Creative Director"
         }
       ]
     },
     {
       "id": "hair-makeup",
       "title": "Hair & Makeup",
-      "description": "Professional hair styling and makeup artistry",
+      "description": "Camera-ready talent, every setup.",
       "categoryImage": "hair-makeup-bg.jpg",
       "vendors": [
         {
           "id": "noel-mckinnon",
           "name": "Noel McKinnon",
-          "bio": "Noel McKinnon is the founder and award winning makeup/hair artist leading Makeup 2 die 4. Known as “the wedding whisperer” per her Best of Boston award. Noel is not just known for styling flawless brides but also has been acknowledged for her impeccable work for some of the most well recognizable people, publications and productions in the world. Alex Baldwin, Hilary Clinton, Tim Gun, People Magazine, ELLE, Modern Luxury Wedding, HBO, Showtime, and Walburger’s to name a few. She was also nominated top five finalist twice in the North American Hairstyling Awards for makeup.",
-          "photo": "noel-mckinnon.jpg"
+          "bio": "Noel McKinnon is the founder and award winning makeup/hair artist leading Makeup 2 die 4. Known as “the wedding whisperer” per her Best of Boston award. Noel is not just known for styling flawless brides but also has been acknowledged for her impeccable work for some of the most well recognizable people, publications and productions in the world. Alec Baldwin, Hillary Clinton, Tim Gunn, People Magazine, ELLE, Modern Luxury Wedding, HBO, Showtime, and Wahlburgers to name a few. She was also twice named a top-five finalist for makeup at the North American Hairstyling Awards.",
+          "photo": "noel-mckinnon.jpg",
+          "role": "Hair & Makeup Artist"
         },
         {
           "id": "vanessa-cortes",
           "name": "Vanessa Cortes",
           "bio": "Vanessa is a professional makeup artist and hairstylist with over 10 years of experience working in fashion, commercial, and lifestyle beauty. She has contributed to professional shoots for brands including Hasbro Toys, Ross-Simons, and Reebok. Vanessa has collaborated with photographers, stylists, and creative teams throughout New England and is the founder of Pop Up Glam Studios, a mobile kids’ beauty experience focused on confidence, creativity, and meaningful moments.",
-          "photo": "vanessa-cortes.jpg"
+          "photo": "vanessa-cortes.jpg",
+          "role": "Hair & Makeup Artist"
         }
       ]
     },
     {
       "id": "sculptor",
       "title": "Sculptor",
-      "description": "Specialty sculpting for product photography",
+      "description": "Custom sculpts, Play-Doh builds and food styling.",
       "categoryImage": "sculptor-bg.jpg",
       "vendors": [
         {
           "id": "jason-loik",
           "name": "Jason Loik",
-          "bio": "Specializing in food styling, Play-Doh creations, and sculptural elements for commercial photography...",
-          "photo": "jason-loik.jpg"
+          "bio": "Jason Loik is a Rhode Island–based toy inventor, sculptor and TV personality, best known for his Play-Doh work. He has created thousands of Play-Doh sculptures for commercials and packaging, helped develop the Play-Doh Builder sets, and served as an expert on the series Play-Doh Squished, with appearances on Good Morning America, GMA3 and PIX11 News.\n\nThrough his company, Loik Studios, Jason has sculpted and designed for Star Wars action figures, My Little Pony, Marvel, G.I. Joe, Mr. Potato Head, Monopoly and National Geographic, and has made everything from toys for children (and elephants) to a large-scale art installation for a museum in Warsaw. He has worked with Hasbro and Handshouse Studio, held creative leadership roles with Wanderland London and Happy Dragon Studio, and taught as an adjunct professor at Massachusetts College of Art and Design, where he studied before earning his MFA at the University of Washington.",
+          "photo": "jason-loik.jpg",
+          "role": "Sculptor / Toy Inventor"
         }
       ]
     }
   ],
   "clients": [
-  { "name": "Nerf", "logo": "nerf.png" },
-  { "name": "Baby Alive", "logo": "baby-alive.png" },
-  { "name": "Mr. Potato Head", "logo": "mr-potato-head.png" },
-  { "name": "Furby", "logo": "furby.png" },
-  { "name": "Play-Doh", "logo": "play-doh.png" },
-  { "name": "GI Joe", "logo": "gi-joe.png" },
-  { "name": "Transformers", "logo": "transformers.png" },
-  { "name": "Disney", "logo": "disney.png" },
-  { "name": "Star Wars", "logo": "star-wars.png" },
-  { "name": "Marvel", "logo": "marvel.png" },
-  { "name": "Magic The Gathering", "logo": "magic-the-gathering.png" },
-  { "name": "Square Enix", "logo": "square-enix.png" },
-  { "name": "CVS", "logo": "cvs.png" },
-  { "name": "L.L.Bean", "logo": "ll-bean.png" },
-  { "name": "Lands End", "logo": "lands-end.png" }
-]
+    {
+      "name": "Nerf",
+      "logo": "nerf.png"
+    },
+    {
+      "name": "Baby Alive",
+      "logo": "baby-alive.png"
+    },
+    {
+      "name": "Mr. Potato Head",
+      "logo": "mr-potato-head.png"
+    },
+    {
+      "name": "Furby",
+      "logo": "furby.png"
+    },
+    {
+      "name": "Play-Doh",
+      "logo": "play-doh.png"
+    },
+    {
+      "name": "GI Joe",
+      "logo": "gi-joe.png"
+    },
+    {
+      "name": "Transformers",
+      "logo": "transformers.png"
+    },
+    {
+      "name": "Disney",
+      "logo": "disney.png"
+    },
+    {
+      "name": "Star Wars",
+      "logo": "star-wars.png"
+    },
+    {
+      "name": "Marvel",
+      "logo": "marvel.png"
+    },
+    {
+      "name": "Magic The Gathering",
+      "logo": "magic-the-gathering.png"
+    },
+    {
+      "name": "Square Enix",
+      "logo": "square-enix.png"
+    },
+    {
+      "name": "CVS",
+      "logo": "cvs.png"
+    },
+    {
+      "name": "L.L.Bean",
+      "logo": "ll-bean.png"
+    },
+    {
+      "name": "Lands End",
+      "logo": "lands-end.png"
+    }
+  ]
 }
