@@ -1,7 +1,7 @@
 {
   "_note": "Projects for the homepage (first 6), /work and each /work/<id> page. gallery: every photo on the project page, cover first ({src, wide}). summary: a short paragraph about the job (optional). category: Photography, Set design, Video or Retouching.",
-  "featured": "tmnt",
-  "featuredImage": "/images/work/mtg-tmnt-commander.jpg",
+  "featured": "voltron",
+  "featuredImage": "/images/work/voltron-hills.jpg",
   "projects": [
     {
       "id": "voltron",
@@ -349,5 +349,6 @@
       "image": "/images/work/foundations--dragon-a-mod-1-1500x750.jpg",
       "summary": null
     }
-  ]
+  ],
+  "featuredPosition": "50% 22%"
 }
