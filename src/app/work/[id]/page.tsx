@@ -5,7 +5,8 @@ import { notFound } from 'next/navigation'
 import { CATEGORY_COLORS, type Project } from '@/components/work/ProjectCard'
 import workData from '../../../../content/work/projects.json'
 
-type FullProject = Project & { gallery: string[]; summary: string | null }
+type Shot = { src: string; wide: boolean }
+type FullProject = Project & { gallery: Shot[]; summary: string | null }
 
 const projects = workData.projects as FullProject[]
 const wrap = 'mx-auto max-w-[1280px] px-5 md:px-[72px]'
@@ -24,12 +25,29 @@ export function generateMetadata({ params }: { params: { id: string } }): Metada
   }
 }
 
-// Layout rhythm for the gallery: wide, then pairs, repeating.
-function spanFor(i: number, total: number) {
-  if (total === 1) return 'md:col-span-2'
-  if (i === 0) return 'md:col-span-2'
-  if (total === 2) return 'md:col-span-2'
-  return ''
+/**
+ * Gallery layout: wide (landscape) shots get a full row; square shots sit in pairs.
+ * If a square has no square right after it, the next square is pulled forward to pair
+ * with it, so nothing gets cropped. A final odd square is shown centered at half width.
+ */
+function layout(shots: Shot[]) {
+  const queue = [...shots]
+  const out: { shot: Shot; mode: 'full' | 'half' | 'solo' }[] = []
+  while (queue.length) {
+    const a = queue.shift()!
+    if (a.wide) {
+      out.push({ shot: a, mode: 'full' })
+      continue
+    }
+    const j = queue.findIndex((s) => !s.wide)
+    if (j === -1) {
+      out.push({ shot: a, mode: 'solo' })
+    } else {
+      const [b] = queue.splice(j, 1)
+      out.push({ shot: a, mode: 'half' }, { shot: b, mode: 'half' })
+    }
+  }
+  return out
 }
 
 export default function ProjectPage({ params }: { params: { id: string } }) {
@@ -38,8 +56,9 @@ export default function ProjectPage({ params }: { params: { id: string } }) {
   const p = projects[index]
   const next = projects[(index + 1) % projects.length]
   const c = CATEGORY_COLORS[p.category] ?? CATEGORY_COLORS.Photography
-  const gallery = p.gallery?.length ? p.gallery : p.image ? [p.image] : []
-  const [cover, ...rest] = gallery
+  const gallery = p.gallery?.length ? p.gallery : p.image ? [{ src: p.image, wide: false }] : []
+  const cover = gallery[0]?.src
+  const rest = layout(gallery.slice(1))
 
   return (
     <>
@@ -80,13 +99,22 @@ export default function ProjectPage({ params }: { params: { id: string } }) {
       {rest.length > 0 && (
         <section className={`${wrap} pb-[clamp(96px,12vw,160px)] pt-6`}>
           <div className="grid gap-6 md:grid-cols-2">
-            {rest.map((src, i) => (
-              <div key={src} className={`relative overflow-hidden rounded-ep bg-ep-charcoal ${spanFor(i + 1, gallery.length) ? `aspect-[16/10] ${spanFor(i + 1, gallery.length)}` : 'aspect-square'}`}>
+            {rest.map(({ shot, mode }, i) => (
+              <div
+                key={shot.src}
+                className={`relative overflow-hidden rounded-ep bg-ep-charcoal ${
+                  mode === 'full'
+                    ? 'aspect-[16/10] md:col-span-2'
+                    : mode === 'solo'
+                      ? 'aspect-square md:col-span-2 md:mx-auto md:w-1/2'
+                      : 'aspect-square'
+                }`}
+              >
                 <Image
-                  src={src}
+                  src={shot.src}
                   alt={`${p.name}, photo ${i + 2} of ${gallery.length}`}
                   fill
-                  sizes="(min-width: 768px) 50vw, 100vw"
+                  sizes={mode === 'full' ? '(min-width: 1280px) 1136px, 100vw' : '(min-width: 768px) 50vw, 100vw'}
                   className="object-cover"
                 />
               </div>

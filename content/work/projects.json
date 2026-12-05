@@ -1,6 +1,6 @@
 {
-  "_note": "Projects for the homepage (first 6), /work and each /work/<id> page. image: cover photo. gallery: every photo on the project page (cover first). summary: a short paragraph about the job (optional). category: Photography, Set design, Video or Retouching.",
-  "featured": "tmnt-commander",
+  "_note": "Projects for the homepage (first 6), /work and each /work/<id> page. gallery: every photo on the project page, cover first ({src, wide}). summary: a short paragraph about the job (optional). category: Photography, Set design, Video or Retouching.",
+  "featured": "tmnt",
   "featuredImage": "/images/work/mtg-tmnt-commander.jpg",
   "projects": [
     {
@@ -9,15 +9,48 @@
       "client": "Hasbro",
       "category": "Set design",
       "services": "Miniature sets · practical effects · photography",
-      "image": "/images/work/voltron-hills.jpg",
       "gallery": [
-        "/images/work/voltron-hills.jpg",
-        "/images/work/voltron-space.jpg",
-        "/images/work/voltron-ice-lion.jpg"
+        {
+          "src": "/images/work/voltron-hills.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron--g5048-prod-vol-horus-0653.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron--g5048-prod-vol-horus-0383.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron--g5048-prod-vol-horus-0530.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron-ice-lion.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron--g5048-prod-vol-horus-0747.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron-space.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron--g5048-prod-vol-horus-17227.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/voltron--g5048-prod-vol-horus-17283.jpg",
+          "wide": false
+        }
       ],
       "ratio": "4/3",
       "flex": "1 1 560px",
       "offset": 0,
+      "image": "/images/work/voltron-hills.jpg",
       "summary": null
     },
     {
@@ -26,15 +59,106 @@
       "client": "Hasbro",
       "category": "Set design",
       "services": "Diorama build · photography",
-      "image": "/images/work/zelda-link.jpg",
       "gallery": [
-        "/images/work/zelda-link.jpg",
-        "/images/work/zelda-figures-group.jpg",
-        "/images/work/zelda-zelda.jpg"
+        {
+          "src": "/images/work/zelda--g4515-dio-lzd-6-thunder-034.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4489-dio-lzd-6-in-figures-1-ast-154.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4491-dio-lzd-dlx-dawn-128.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4515-dio-lzd-6-thunder-032.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4516-dio-lzd-6-gale-094.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4491-dio-lzd-dlx-dawn-114.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4515-dio-lzd-6-thunder-064.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4516-dio-lzd-6-gale-085.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/zelda--g4515-dio-lzd-6-thunder-071.jpg",
+          "wide": true
+        }
       ],
       "ratio": "4/5",
       "flex": "1 1 360px",
       "offset": 120,
+      "image": "/images/work/zelda--g4515-dio-lzd-6-thunder-034.jpg",
+      "summary": null
+    },
+    {
+      "id": "secrets-of-strixhaven",
+      "name": "Secrets of Strixhaven",
+      "client": "Magic: The Gathering",
+      "category": "Set design",
+      "services": "Set dressing · tabletop styling · product photography",
+      "gallery": [
+        {
+          "src": "/images/work/sos--d5348-ls-mtg-sos-commander-3-0561.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/sos--d5339-ls-mtg-sos-commander-bundle-1506.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/sos--d5346-ls-mtg-sos-commander-1-0653.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/sos--d5347-ls-mtg-sos-commander-2-1381.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/sos--d5349-ls-mtg-sos-commander-4-0913.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/sos--d5350-ls-mtg-sos-commander-5-1018.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/sos--d5350-ls-mtg-sos-commander-5-1115.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/sos--d5336-ls-mtg-sos-collector-booster-0114.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/sos--d5336-ls-mtg-sos-collector-booster-0156.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/sos--d5334-ls-mtg-sos-play-booster-0387.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/sos--d5334-ls-mtg-sos-play-booster-0400.jpg",
+          "wide": false
+        }
+      ],
+      "ratio": "16/10",
+      "flex": "1 1 480px",
+      "offset": 0,
+      "image": "/images/work/sos--d5348-ls-mtg-sos-commander-3-0561.jpg",
       "summary": null
     },
     {
@@ -43,30 +167,62 @@
       "client": "Magic: The Gathering",
       "category": "Set design",
       "services": "Set build · lighting · product photography",
-      "image": "/images/work/mtg-star-trek-beam-me-up.jpg",
       "gallery": [
-        "/images/work/mtg-star-trek-beam-me-up.jpg",
-        "/images/work/mtg-star-trek-picard.jpg",
-        "/images/work/mtg-star-trek-bundle.jpg"
+        {
+          "src": "/images/work/mtg-star-trek-beam-me-up.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/mtg-star-trek-picard.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/mtg-star-trek-bundle.jpg",
+          "wide": false
+        }
       ],
       "ratio": "1/1",
-      "flex": "1 1 420px",
-      "offset": 0,
+      "flex": "1 1 400px",
+      "offset": 60,
+      "image": "/images/work/mtg-star-trek-beam-me-up.jpg",
       "summary": null
     },
     {
-      "id": "tmnt-commander",
-      "name": "Turtle Power! Commander Deck",
+      "id": "tmnt",
+      "name": "Teenage Mutant Ninja Turtles",
       "client": "Magic: The Gathering",
       "category": "Set design",
       "services": "Set build · lighting · product photography",
-      "image": "/images/work/mtg-tmnt-commander.jpg",
       "gallery": [
-        "/images/work/mtg-tmnt-commander.jpg"
+        {
+          "src": "/images/work/mtg-tmnt-commander.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/tmnt--d5169-ls-mtg-tmnt-commander-deck-1247.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/tmnt--d5169-ls-mtg-tmnt-commander-deck-1262.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/tmnt--d5172-ls-mtg-tmnt-turtle-team-up-1602.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/tmnt--d5172-ls-mtg-tmnt-turtle-team-up-1665.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/tmnt--d5165-ls-mtg-tmnt-collector-booster-1118-a-2b.jpg",
+          "wide": false
+        }
       ],
       "ratio": "16/10",
-      "flex": "1 1 500px",
-      "offset": 60,
+      "flex": "1 1 520px",
+      "offset": 0,
+      "image": "/images/work/mtg-tmnt-commander.jpg",
       "summary": null
     },
     {
@@ -75,46 +231,122 @@
       "client": "Magic: The Gathering",
       "category": "Set design",
       "services": "Set dressing · tabletop styling · product photography",
-      "image": "/images/work/mtg-hobbit-scene-box.jpg",
       "gallery": [
-        "/images/work/mtg-hobbit-scene-box.jpg",
-        "/images/work/mtg-hobbit-draft-night.jpg",
-        "/images/work/mtg-hobbit-bundle.jpg"
+        {
+          "src": "/images/work/mtg-hobbit-scene-box.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/hob--hob-scene-box-1-a-mod-1.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/mtg-hobbit-draft-night.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/hob--hob-draft-night-carousel-6.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/hob--hob-play-booster-carousel-4.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/hob--hob-scene-box-2-carousel-2.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/hob--hob-collector-booster-a-mod-1.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/mtg-hobbit-bundle.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/hob--hob-bundle-a-mod-1.jpg",
+          "wide": true
+        }
       ],
       "ratio": "3/4",
       "flex": "1 1 340px",
-      "offset": 0,
+      "offset": 80,
+      "image": "/images/work/mtg-hobbit-scene-box.jpg",
       "summary": null
     },
     {
-      "id": "marvel-collector",
-      "name": "Marvel Super Heroes Collector Boosters",
+      "id": "marvel-super-heroes",
+      "name": "Marvel Super Heroes",
       "client": "Magic: The Gathering",
       "category": "Photography",
       "services": "Product photography",
-      "image": "/images/work/mtg-marvel-collector-booster.jpg",
       "gallery": [
-        "/images/work/mtg-marvel-collector-booster.jpg"
+        {
+          "src": "/images/work/mtg-marvel-collector-booster.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/msh--msh-d5358-ls-mtg-collector-booster-0673.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/msh--msh-d5358-ls-mtg-collector-booster-0690.jpg",
+          "wide": false
+        }
       ],
       "ratio": "16/9",
       "flex": "1 1 600px",
-      "offset": 80,
+      "offset": 0,
+      "image": "/images/work/mtg-marvel-collector-booster.jpg",
       "summary": null
     },
     {
-      "id": "collector-cards",
-      "name": "Collector card photography",
+      "id": "reality-fracture",
+      "name": "Reality Fracture",
       "client": "Magic: The Gathering",
       "category": "Retouching",
-      "services": "Card photography · compositing",
-      "image": "/images/work/mtg-card-glass.jpg",
+      "services": "Card photography · compositing · product photography",
       "gallery": [
-        "/images/work/mtg-card-glass.jpg",
-        "/images/work/mtg-card-light-realms.jpg"
+        {
+          "src": "/images/work/fra--a-mod-1.jpg",
+          "wide": true
+        },
+        {
+          "src": "/images/work/mtg-card-glass.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/fra--carousel-3.jpg",
+          "wide": false
+        },
+        {
+          "src": "/images/work/mtg-card-light-realms.jpg",
+          "wide": false
+        }
       ],
-      "ratio": "1/1",
-      "flex": "1 1 440px",
+      "ratio": "16/10",
+      "flex": "1 1 460px",
+      "offset": 60,
+      "image": "/images/work/fra--a-mod-1.jpg",
+      "summary": null
+    },
+    {
+      "id": "foundations",
+      "name": "Foundations",
+      "client": "Magic: The Gathering",
+      "category": "Photography",
+      "services": "Product photography · lighting",
+      "gallery": [
+        {
+          "src": "/images/work/foundations--dragon-a-mod-1-1500x750.jpg",
+          "wide": true
+        }
+      ],
+      "ratio": "2/1",
+      "flex": "1 1 560px",
       "offset": 0,
+      "image": "/images/work/foundations--dragon-a-mod-1-1500x750.jpg",
       "summary": null
     }
   ]
